@@ -109,7 +109,7 @@ namespace Send_HighVolume_SMS
                     new MessageCreateRequest { to = new String[] { "RecipientN-Phone-Number }, text = "Hola Maria" }
                     */
                 };
-                // This text becomes the default text and can be obmitted, if the text in a recipient object is not specified, this text will be used
+                // This text becomes the default text and can be omitted. If the text in a recipient object is not specified, this text will be used
                 bodyParams.text = "Hello Team";
 
                 var resp = await restClient.Restapi().Account().A2pSms().Batches().Post(bodyParams);
