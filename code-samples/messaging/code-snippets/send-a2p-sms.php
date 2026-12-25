@@ -60,7 +60,7 @@ function send_personalized_sms($fromNumber) {
   try {
     $bodyParams = array(
       'from' => $fromNumber,
-      // This text becomes the default text and can be obmitted, if the text in a recipient object is not specified, this text will be used
+      // This text becomes the default text and can be omitted. If the text in a recipient object is not specified, this text will be used
       'text' => "Hello Team",
       'messages' => array(
         array ('to' => array ($RECIPIENT), 'text' => "Hello Alice")
